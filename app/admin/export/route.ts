@@ -18,7 +18,8 @@ export async function GET(req: Request) {
   const lines = rows.map((e) =>
     [
       new Date(e.createdAt).toLocaleString("en-IN", { timeZone: "Asia/Kolkata" }),
-      e.name, e.phone, e.area, e.service, e.property, e.message, STATUS_LABELS[e.status],
+      // Drop a leading "+" from phone numbers so Excel shows "91 91234 56789" instead of treating it as a formula.
+      e.name, e.phone.replace(/^\+/, ""), e.area, e.service, e.property, e.message, STATUS_LABELS[e.status],
     ].map(cell).join(","),
   );
   const csv = "﻿" + [header.join(","), ...lines].join("\r\n");
