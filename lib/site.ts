@@ -6,7 +6,7 @@
 
 export const SITE = {
   name: "Sawariya Home Decor",
-  url: "https://sawariyahomedecor.in",
+  url: "https://www.sawariyahomedecor.in",
   whatsapp: "919999999999", // TODO: country code + number, digits only (91 = India)
   phone: "+91 99999 99999", // TODO
   email: "info@sawariyahomedecor.in", // TODO
