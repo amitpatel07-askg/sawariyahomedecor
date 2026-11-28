@@ -78,7 +78,7 @@ The `enquiries` collection and its indexes are created automatically the first t
 
 ## 5. Connect the domain (GoDaddy → Vercel)
 
-1. In Vercel, go to **Project → Settings → Domains**. Add `sawariyahomedecor.in` and `www.sawariyahomedecor.in`.
+1. In Vercel, go to **Project → Settings → Domains**. Add `www.sawariyahomedecor.in` (main address, connected to Production), and add `sawariyahomedecor.in` as a **308 redirect** to `www.sawariyahomedecor.in`. The canonical URL is set in `lib/site.ts` (`SITE.url`).
 2. In GoDaddy, go to **Domain → DNS**. Delete any existing **A** record for `@` (for example "Parked"), then add the records Vercel shows. They are usually:
 
    | Type | Name | Value |
